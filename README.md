@@ -5,11 +5,9 @@
 <a href="https://www.npmjs.com/package/@brotskyllc/react-data-table">npm package</a> · [License](./LICENSE)
 
 <p>
-  <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" width="24" alt=""> Proudly uses PRLane</a>
-  ·
-  <a href="https://www.myguardforce.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.myguardforce.com/myguardforce-logo-dark.svg"><img src="https://www.myguardforce.com/myguardforce-logo.png" width="24" height="24" alt=""></picture> Used on MyGuardForce.com</a>
-  ·
-  <a href="https://www.brotskydesigns.com/"><img src="https://www.brotskydesigns.com/apple-touch-icon.png" width="24" height="24" alt=""> By Brotsky</a>, LLC
+  <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" alt="" height="24" align="absmiddle"> Proudly uses PRLane</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.brotskydesigns.com/"><img src="https://www.brotskydesigns.com/apple-touch-icon.png" alt="" height="24" align="absmiddle"> By Brotsky, LLC</a>
 </p>
 
 A controlled React 19 table renderer extracted from AEGIS's shared table. The host owns data fetching, search, filtering, pagination, selection state, preferences, business actions, and exports. No network or storage access is performed by this package.
@@ -20,7 +18,21 @@ A controlled React 19 table renderer extracted from AEGIS's shared table. The ho
 npm install --save-exact @brotskyllc/react-data-table@0.1.1
 ```
 
-This package is MIT licensed. Preserve `LICENSE` and `THIRD_PARTY_NOTICES.md` when redistributing.
+The package is MIT licensed. When redistributing it, preserve `LICENSE` and `THIRD_PARTY_NOTICES.md`. A checksum-verified `npm pack` artifact is also supported.
+
+## Used by
+
+<p>
+  <a href="https://www.myguardforce.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.myguardforce.com/myguardforce-logo-dark.svg"><img src="https://www.myguardforce.com/myguardforce-logo.png" alt="" height="24" align="absmiddle"></picture> MyGuardForce</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" alt="" height="24" align="absmiddle"> PRLane</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.blabadoo.com/"><img src="https://www.blabadoo.com/brand/icon-192.png" alt="" height="24" align="absmiddle"> Blabadoo</a>
+  &nbsp;·&nbsp;
+  <a href="https://app.mentionmoth.com/"><img src="https://app.mentionmoth.com/apple-touch-icon.png" alt="" height="24" align="absmiddle"> MentionMoth</a>
+  &nbsp;·&nbsp;
+  <a href="https://factory.brotskydesigns.com/"><img src="https://factory.brotskydesigns.com/apple-icon" alt="" height="24" align="absmiddle"> Startup Factory</a>
+</p>
 
 ## Usage
 
