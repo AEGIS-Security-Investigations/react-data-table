@@ -1,4 +1,8 @@
-# React Data Table
+# React Data Table for React 19
+
+`@brotskyllc/react-data-table` renders controlled React 19 data tables with sorting callbacks, selection, and customizable columns. Your app provides the rows, business logic, and persistence.
+
+[npm package](https://www.npmjs.com/package/@brotskyllc/react-data-table) · [License](./LICENSE)
 
 <p>
   <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" width="24" alt=""> Proudly uses PRLane</a>
@@ -10,7 +14,13 @@
 
 A controlled React 19 table renderer extracted from AEGIS's shared table. The host owns data fetching, search, filtering, pagination, selection state, preferences, business actions, and exports. No network or storage access is performed by this package.
 
-**MIT licensed.** Source is public. The public npm package name is `@brotskyllc/react-data-table`; after its first release, install with `npm install --save-exact @brotskyllc/react-data-table@0.1.0`. Use `npm view @brotskyllc/react-data-table version` to check registry availability. A checksum-verified `npm pack` artifact is also supported. Preserve LICENSE and THIRD_PARTY_NOTICES.md when redistributing.
+## Install
+
+```sh
+npm install --save-exact @brotskyllc/react-data-table@0.1.1
+```
+
+This package is MIT licensed. Preserve `LICENSE` and `THIRD_PARTY_NOTICES.md` when redistributing.
 
 ## Usage
 
@@ -81,6 +91,12 @@ coss appearance by default; add `whitespace-normal` to a column's
 `className` if its content should wrap.
 
 Keep authentication, GraphQL types, application IDs, export auditing, saved views, responsive facet chrome, pagination and retry UI in the host. Business actions remain cell render functions supplied by the app.
+
+## Frequently asked questions
+
+### Does React Data Table fetch or paginate data?
+
+The application owns fetching, filtering, and pagination. Pass the current rows, columns, selection, and callbacks to the table renderer.
 
 ## Development and distribution
 
