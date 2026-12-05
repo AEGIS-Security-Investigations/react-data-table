@@ -2,7 +2,7 @@
 
 `@brotskyllc/react-data-table` renders controlled React 19 data tables with sorting callbacks, selection, and customizable columns. Your app provides the rows, business logic, and persistence.
 
-[npm package](https://www.npmjs.com/package/@brotskyllc/react-data-table) · [License](./LICENSE)
+<a href="https://www.npmjs.com/package/@brotskyllc/react-data-table">npm package</a> · [License](./LICENSE)
 
 <p>
   <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" width="24" alt=""> Proudly uses PRLane</a>

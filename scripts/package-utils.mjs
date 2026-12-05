@@ -8,8 +8,9 @@ export function run(command, args, cwd = root) {
   return execFileSync(command, args, { cwd, encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] });
 }
 
-// Reviewed public attribution URLs, allowed only as complete quoted README links.
-const README_BRAND_URLS = new Set([
+// Reviewed public URLs, allowed only as complete quoted README links.
+const README_PUBLIC_URLS = new Set([
+  "https://www.npmjs.com/package/@brotskyllc/react-data-table",
   "https://www.myguardforce.com/",
   "https://www.myguardforce.com/myguardforce-logo-dark.svg",
   "https://www.myguardforce.com/myguardforce-logo.png",
@@ -17,6 +18,12 @@ const README_BRAND_URLS = new Set([
   "https://www.prlane.com/brand/prlane/prlane-symbol-dark.png",
   "https://www.brotskydesigns.com/",
   "https://www.brotskydesigns.com/apple-touch-icon.png",
+  "https://www.blabadoo.com/",
+  "https://www.blabadoo.com/brand/icon-192.png",
+  "https://app.mentionmoth.com/",
+  "https://app.mentionmoth.com/apple-touch-icon.png",
+  "https://factory.brotskydesigns.com/",
+  "https://factory.brotskydesigns.com/apple-icon",
 ]);
 
 // npm 10/11 return a list; npm 12 returns an object keyed by package name.
@@ -97,7 +104,7 @@ export function packAndAudit(work) {
       const [, host] = match;
       const start = match.index ?? 0;
       const quotedUrl = text[start - 1] === '"' ? text.slice(start).split('"', 1)[0] : "";
-      if (file === "README.md" && quotedUrl && README_BRAND_URLS.has(quotedUrl)) {
+      if (file === "README.md" && quotedUrl && README_PUBLIC_URLS.has(quotedUrl)) {
         continue;
       }
       if (!hosts.has(host)) throw new Error(`Unreviewed URL host in ${file}`);
