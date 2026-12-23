@@ -231,3 +231,31 @@ test("lazy drag body renders accessible handles", async () => {
 		await screen.findByRole("button", { name: "Reorder Alpha" }),
 	).toBeTruthy();
 });
+
+test("a column's cell alignment does not move its title", () => {
+	render(
+		<DataTableCore
+			{...defaults}
+			columns={[
+				{ key: "name", header: "Name", className: "align-top" },
+				{
+					key: "amount",
+					header: "Amount",
+					className: "align-top",
+					headerClassName: "align-bottom",
+				},
+			]}
+		/>,
+	);
+	const name = screen.getByRole("columnheader", { name: "Name" }).classList;
+	expect(name.contains("align-middle")).toBe(true);
+	expect(name.contains("align-top")).toBe(false);
+	expect(
+		screen
+			.getByRole("columnheader", { name: "Amount" })
+			.classList.contains("align-bottom"),
+	).toBe(true);
+	expect(
+		screen.getAllByRole("cell")[0].classList.contains("align-top"),
+	).toBe(true);
+});
