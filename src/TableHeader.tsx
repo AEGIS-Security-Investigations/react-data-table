@@ -148,6 +148,9 @@ export const DataTableHeader = <T,>({
 							column.sortable && "cursor-pointer",
 							columnResize && "relative",
 							column.className,
+							// `className` styles the cells too: a column whose cells sit
+							// at the top must not lift its title out of line.
+							"align-middle",
 							column.headerClassName,
 						)}
 						style={getColumnWidthStyle(styleWidth)}
